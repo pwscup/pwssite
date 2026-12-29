@@ -31,7 +31,7 @@ GitHub上でMarkdownファイルを編集・commitするだけでページを更
 | 手順 | 概要 | 内容 |
 |---|---|---|
 | 1 | 全体像の把握 | [全体構成スライド](https://docs.google.com/presentation/d/1VPrXKw8AN9LVo-EXei2zOkcJoQwn1LSfwvPKT-2-5lA/edit)を読む（思いと全体構成） |
-| 2 | Markdownの編集 | gh-pagesブランチの `/202*/markdown/` 等にある `.md` ファイルをマークダウン形式で編集（新規ページは `.md` を新規作成） |
+| 2 | Markdownの編集 | gh-pagesブランチの `2026/markdown/` または `ppsd/markdown/` にある `.md` ファイルをマークダウン形式で編集（新規ページは `.md` を新規作成）。自動変換の対象はこの2つだけです |
 | 3 | ビルド完了を待つ | commitすると [GitHub Actions](https://github.com/pwscup/pwssite/actions) が自動でHTML変換を実行する。Actionsタブで全ジョブが完了（緑チェック）になるまで待つ |
 | 4 | テスト環境で確認 | [テスト環境](https://pwscup.github.io/pwssite)で見た目を確認。問題があれば再度編集してcommit |
 | 5 | 本番へデプロイ | 問題なければ gh-pages → master にマージ。少し待つと[本番環境](https://www.iwsec.org/pws/)にデプロイされる |
@@ -83,14 +83,17 @@ GitHub上の操作のみで完結できます（ローカルでの作業も可�
 ## 04. フォルダ・ファイル構成
 
 リポジトリの主要なディレクトリとその役割です。
-コンテンツの編集対象は `2020` 以降の年度フォルダと [`ppsd/`](ppsd/) です。
+自動変換（ビルド）の対象は、[`pyproject.toml`](pyproject.toml) の
+`[tool.pwssite] targets` で指定された `2026/` と `ppsd/` のみです。
+それ以外の年度フォルダのmdファイルを編集しても、HTMLには反映されません。
 
 | フォルダ | 管理 | 説明 |
 |---|---|---|
 | `2018以前` | 対象外 | PWS2018以前のサイト。gitで管理していませんでした |
 | [`2019/`](2019/) | 対象外 | PWS2019のサイト。htmlファイルを直接編集 |
-| `2020/` 以降 | **管理対象** | PWS各年度のサイト。mdファイルをGitHub上で編集して作成 |
-| [`ppsd/`](ppsd/) | **管理対象** | データ合成技術評価委員会のサイト。2020以降と同じ運用 |
+| `2020/`〜`2025/` | 対象外 | 過去年度のサイト。mdファイルを編集しても自動変換されません |
+| [`2026/`](2026/) | **管理対象** | PWS2026のサイト。mdファイルをGitHub上で編集して作成 |
+| [`ppsd/`](ppsd/) | **管理対象** | データ合成技術評価委員会のサイト。2026と同じ運用 |
 | [`about/`](about/) | **管理対象** | PWS Cup 事例アーカイブ。データはスプレッドシートから同期（[03](#03-事例アーカイブの更新方法)参照） |
 | [`scripts/`](scripts/) | **管理対象** | 共通ビルドスクリプト（[build.py](scripts/build.py), [make.py](scripts/make.py), [create_folder.py](scripts/create_folder.py)）、事例アーカイブの同期（[sync_cases.py](scripts/sync_cases.py)） |
 | [`tests/`](tests/) | **管理対象** | テストコード（pytest） |
@@ -150,7 +153,7 @@ HTML変換には [markdown-it-py](https://markdown-it-py.readthedocs.io/) を使
 | 項目 | 内容 |
 |---|---|
 | スタイルシート・フッタ | 編集しない想定です（`style.css` や template 内のフッタ） |
-| 大きなデータ | GitHubにはサイズの大きなデータを置けません。Google Driveの公開URL等を利用してください |
+| 大きなデータ | リポジトリにはサイズの大きなデータを置けません。GitHub Releasesに置き、ページからリンクしてください（`*.zip` は `.gitignore` 対象です） |
 
 ---
 

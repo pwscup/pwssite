@@ -75,7 +75,11 @@ jobs:
 
       # --force は必須。git は mtime を保存しないため、checkout 直後の
       # md/html の新旧関係は不定で、差分ビルドだと黙ってスキップされうる。
+      # 仮想環境はワークスペース外に作る。path: ./ のままアップロードすると
+      # .venv まで GitHub Pages に公開されてしまうため。
       - name: Build HTML
+        env:
+          UV_PROJECT_ENVIRONMENT: ${{ runner.temp }}/pwssite-venv
         run: |
           uv run python3 make.py --force
 
@@ -89,6 +93,10 @@ jobs:
             git commit -m 'Generate HTML [skip ci]'
             git push origin gh-pages
           fi
+
+      # 念のため、Pages アーティファクトに .venv が混ざらないよう除去する
+      - name: Remove virtual environment from artifact
+        run: rm -rf .venv
 
       # GitHub Pages へ渡すアーティファクトをアップロード
       - name: Upload Pages artifact
