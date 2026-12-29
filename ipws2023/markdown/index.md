@@ -6,7 +6,7 @@
 </div>
 
 <div align="center">
- <a href="./Images/poster2023_full.png">
+ <a href="https://github.com/pwscup/pwssite/releases/download/data-ipws2023/poster2023_full.png">
   <img src="./Images/poster2023.jpg" width=50%>
  </a>
 </div>

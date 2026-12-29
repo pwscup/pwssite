@@ -471,10 +471,10 @@
 
 ## 予備戦
 ### <a id="pre-attack-data"></a>攻撃用データ
-- [Team01-05](./Images/PWSCUP2025_Pre_Data_for_Attack_01-05.zip)
-- [Team06-10](./Images/PWSCUP2025_Pre_Data_for_Attack_06-10.zip)
-- [Team11-15](./Images/PWSCUP2025_Pre_Data_for_Attack_11-15.zip)
-- [Team16-22](./Images/PWSCUP2025_Pre_Data_for_Attack_16-22.zip)
+- [Team01-05](https://github.com/pwscup/pwssite/releases/download/data-2025/PWSCUP2025_Pre_Data_for_Attack_01-05.zip)
+- [Team06-10](https://github.com/pwscup/pwssite/releases/download/data-2025/PWSCUP2025_Pre_Data_for_Attack_06-10.zip)
+- [Team11-15](https://github.com/pwscup/pwssite/releases/download/data-2025/PWSCUP2025_Pre_Data_for_Attack_11-15.zip)
+- [Team16-22](https://github.com/pwscup/pwssite/releases/download/data-2025/PWSCUP2025_Pre_Data_for_Attack_16-22.zip)
 - ※ Team14のC14.csvはレコード数が不足しているため、匿名性の得点は0点としますが、攻撃対象には含めます。
 
 ### <a id="pre-result"></a>結果
@@ -491,11 +491,11 @@
 
 ## 本戦
 ### <a id="main-attack-data"></a>攻撃用データ
-- [Team01](./Images/PWSCUP2025_Main_Data_for_Attack_01.zip)
-- [Team02-06](./Images/PWSCUP2025_Main_Data_for_Attack_02-06.zip)
-- [Team07-12](./Images/PWSCUP2025_Main_Data_for_Attack_07-12.zip)
-- [Team13-18](./Images/PWSCUP2025_Main_Data_for_Attack_13-18.zip)
-- [Team19-24](./Images/PWSCUP2025_Main_Data_for_Attack_19-24.zip)
+- [Team01](https://github.com/pwscup/pwssite/releases/download/data-2025/PWSCUP2025_Main_Data_for_Attack_01.zip)
+- [Team02-06](https://github.com/pwscup/pwssite/releases/download/data-2025/PWSCUP2025_Main_Data_for_Attack_02-06.zip)
+- [Team07-12](https://github.com/pwscup/pwssite/releases/download/data-2025/PWSCUP2025_Main_Data_for_Attack_07-12.zip)
+- [Team13-18](https://github.com/pwscup/pwssite/releases/download/data-2025/PWSCUP2025_Main_Data_for_Attack_13-18.zip)
+- [Team19-24](https://github.com/pwscup/pwssite/releases/download/data-2025/PWSCUP2025_Main_Data_for_Attack_19-24.zip)
 
 ### <a id="main-result"></a>結果
 - 本戦総合1位：Team 18 神ぼ大 sponsored by νττ
