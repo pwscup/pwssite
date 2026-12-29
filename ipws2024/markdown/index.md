@@ -12,13 +12,13 @@
 - September 21st, 2024: Published the final results.
 - September 15th, 2024: Published winners and final program.
 - August 29th, 2024: Added the information for the final presentation on 20 September, 2024.
-- August 20th, 2024: Published [data for the attack phase](./Images/ipwscup2024AttackData.zip).
+- August 20th, 2024: Published [data for the attack phase](https://github.com/pwscup/pwssite/releases/download/data-ipws2024/ipwscup2024AttackData.zip).
 - August 20th, 2024: Published [the result of anonymization phase](./Images/AnonymizationPhaseScore.csv).
-- July 31st, 2024: Rulebook updated to [Ver 1.2](./Images/20240731_iPWSCUP2024.pdf) (Some minor changes to the scoring rules on page 14.).
+- July 31st, 2024: Rulebook updated to [Ver 1.2](https://github.com/pwscup/pwssite/releases/download/data-ipws2024/20240731_iPWSCUP2024.pdf) (Some minor changes to the scoring rules on page 14.).
 - July 26th, 2024: Added participating teams.
-- July 25th, 2024: Rulebook updated to [Ver 1.1](./Images/20240725_iPWSCUP2024.pdf).
+- July 25th, 2024: Rulebook updated to [Ver 1.1](https://github.com/pwscup/pwssite/releases/download/data-ipws2024/20240725_iPWSCUP2024.pdf).
 - July 16th, 2024: Added [Sample scripts](https://github.com/pwscup/pwscup2024-scripts).
-- July 14th, 2024: Added [Rules explanation slides](./Images/20240714_iPWSCUP2024.pdf).
+- July 14th, 2024: Added [Rules explanation slides](https://github.com/pwscup/pwssite/releases/download/data-ipws2024/20240714_iPWSCUP2024.pdf).
 - July 11st, 2024: Added [entry](./entry.html) page.
 - July 12nd, 2024: Added poster.
 - June 20th, 2024: Opened this page.
@@ -81,9 +81,9 @@ We will respond with more information.
 - Best Attack Award: 10,000 JPY on VISA Gift Card
 
 ## Documents/Resources
-- [Rulebook Ver 1.2](./Images/20240731_iPWSCUP2024.pdf)
-- [Rulebook Ver 1.1](./Images/20240725_iPWSCUP2024.pdf)
-- [Rulebook Ver 1.0](./Images/20240714_iPWSCUP2024.pdf)
+- [Rulebook Ver 1.2](https://github.com/pwscup/pwssite/releases/download/data-ipws2024/20240731_iPWSCUP2024.pdf)
+- [Rulebook Ver 1.1](https://github.com/pwscup/pwssite/releases/download/data-ipws2024/20240725_iPWSCUP2024.pdf)
+- [Rulebook Ver 1.0](https://github.com/pwscup/pwssite/releases/download/data-ipws2024/20240714_iPWSCUP2024.pdf)
 - [Sample scripts](https://github.com/pwscup/pwscup2024-scripts).
 
 ## How to participate in the iPWS Cup 2024
