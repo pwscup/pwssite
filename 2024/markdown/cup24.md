@@ -5,15 +5,15 @@
 ## PWS Cup 2024 は終了しました。ご参加頂いたみなさま、ありがとうございました。
 
 ## What's New
-- 2024/11/04(月) PWS Cup 2024 [発表会資料](./Images/20241024_PWSCUP2024.pdf)を公開
+- 2024/11/04(月) PWS Cup 2024 [発表会資料](https://github.com/pwscup/pwssite/releases/download/data-2024/20241024_PWSCUP2024.pdf)を公開
 - 2024/11/04(月) [本戦＆総合の結果](./Images/result_main_and_overall.xlsx)と[本戦結果詳細](./Images/result_main_detail.xlsx)を公開
 - 2024/11/04(月) ポスターを一部公開
 - 2024/10/21(月) 審査員を公開
 - 2024/10/15(火) 10/24(木)のPWS Cup 2024タイムテーブルを公開
-- 2024/10/01(火) [本戦攻撃フェーズの攻撃用データ(19.3MB)](./Images/mainAttackData.zip)を公開
+- 2024/10/01(火) [本戦攻撃フェーズの攻撃用データ(19.3MB)](https://github.com/pwscup/pwssite/releases/download/data-2024/mainAttackData.zip)を公開
 - 2024/09/09(月) 予備戦の結果と各チームのデータを公開
 - 2024/09/09(月) PWSCup2024中間説明会の動画と資料をアップ
-- 2024/08/16(金) [予備戦攻撃フェーズの攻撃用データ](./Images/preAttackData2.zip)を公開
+- 2024/08/16(金) [予備戦攻撃フェーズの攻撃用データ](https://github.com/pwscup/pwssite/releases/download/data-2024/preAttackData2.zip)を公開
 - 2024/08/16(金) [予備戦加工フェーズの結果](./Images/preAnonymizationPhaseScore.csv)を公開
 - 2024/07/31(水) PWSCup2024＆iPWSCup2024 ルール説明資料Ver1.2を公開（P.17に記載の得点ルールを一部変更）
 - 2024/07/26(金) 参加チームを公開
@@ -81,15 +81,15 @@
 ## 参加者向け資料
 - [本戦＆総合の結果](./Images/result_main_and_overall.xlsx)
 - [本戦結果詳細](./Images/result_main_detail.xlsx)（2行目の"XXi"はTeamXXの個人特定攻撃の成功数、"XXd"はTeamXXのDB再構築攻撃の成功数）
-- [10/24発表会資料](./Images/20241024_PWSCUP2024.pdf)
-- [予備戦の結果と各チームのデータ(zip(7.3MB))](./Images/pre.zip)
+- [10/24発表会資料](https://github.com/pwscup/pwssite/releases/download/data-2024/20241024_PWSCUP2024.pdf)
+- [予備戦の結果と各チームのデータ(zip(7.3MB))](https://github.com/pwscup/pwssite/releases/download/data-2024/pre.zip)
 - [PWSCup2024中間説明会の動画](https://youtu.be/bvbgCIdS5Js)
 - [PWSCup2024中間説明会の資料(PDF)](./Images/20240909_PWSCUP2024_middle.pdf)
 - [予備選加工フェーズの結果(csv)](./Images/preAnonymizationPhaseScore.csv)
-- [PWSCup2024＆iPWSCup2024 ルール説明資料Ver1.2(PDF)](./Images/20240731_PWSCUP2024_iPWSCUP2024.pdf)
-- [PWSCup2024＆iPWSCup2024 ルール説明資料Ver1.1(PDF)](./Images/20240723_PWSCUP2024_iPWSCUP2024.pdf)
+- [PWSCup2024＆iPWSCup2024 ルール説明資料Ver1.2(PDF)](https://github.com/pwscup/pwssite/releases/download/data-2024/20240731_PWSCUP2024_iPWSCUP2024.pdf)
+- [PWSCup2024＆iPWSCup2024 ルール説明資料Ver1.1(PDF)](https://github.com/pwscup/pwssite/releases/download/data-2024/20240723_PWSCUP2024_iPWSCUP2024.pdf)
 - [PWSCup2024＆iPWSCup2024説明会の動画](https://youtu.be/uEHFeoOJ4Hg)
-- [PWSCup2024＆iPWSCup2024説明会の資料(PDF)](./Images/20240712_PWSCUP2024_iPWSCUP2024.pdf)
+- [PWSCup2024＆iPWSCup2024説明会の資料(PDF)](https://github.com/pwscup/pwssite/releases/download/data-2024/20240712_PWSCUP2024_iPWSCUP2024.pdf)
 
 ## 主催
 情報処理学会 コンピュータセキュリティ研究会 PWS組織委員会  
